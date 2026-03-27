@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "company": "Entreprise XYZ",
+    "role": "Développeur Frontend",
+    "period": "2023 – Présent",
+    "description": "Développement d'interfaces avec Vue.js."
+  },
+  {
+    "id": 2,
+    "company": "Startup ABC",
+    "role": "Stagiaire Fullstack",
+    "period": "2022 – 2023",
+    "description": "Création d'APIs REST et intégration frontend."
+  }
+]

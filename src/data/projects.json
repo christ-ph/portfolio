@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Mon App",
+    "description": "Une app Vue.js avec API REST.",
+    "tech": ["Vue.js", "Node.js", "MySQL"],
+    "github": "https://github.com/...",
+    "demo": "https://monapp.com",
+    "image": "/projects/app1.png"
+  },
+  {
+    "id": 2,
+    "title": "Portfolio",
+    "description": "Mon portfolio personnel.",
+    "tech": ["Vue.js", "Vite"],
+    "github": "https://github.com/...",
+    "demo": "",
+    "image": "/projects/portfolio.png"
+  }
+]
